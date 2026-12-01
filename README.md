@@ -1,6 +1,6 @@
 # Thiago Langone
 
-**IT Infrastructure & Automation Engineer** — Buenos Aires, Argentina 🇦🇷
+**IT Infrastructure & Automation Engineer** — Buenos Aires, Argentina
 
 Since July 2026 I have been on the IT team of a six-company automotive dealer group: 30+ branch offices, 500+ Windows endpoints, six independent Active Directory domains. Beyond operating that environment, I build tooling for it.
 
@@ -20,16 +20,18 @@ Most of my day is Windows, Active Directory, networking and PowerShell. The inte
 
 ---
 
-## Public projects
+## Projects
+
+All public except the two marked private.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [SystemMonitor](https://github.com/JimmyAlter/systemmonitor) | RMM console and agents: inventory, metrics, remote execution with every command audited against its operator | React · TypeScript · Node/Express · PostgreSQL · PowerShell |
+| SystemMonitor (private repo) | RMM console and agents: inventory, metrics, remote execution with every command audited against its operator | React · TypeScript · Node/Express · PostgreSQL · PowerShell |
 | [guarded-sql-mcp](https://github.com/JimmyAlter/guarded-sql-mcp) | MCP server exposing PostgreSQL to LLM agents through a fixed catalog of read-only, parameterized queries | TypeScript · MCP SDK · PostgreSQL |
 | [ad-lifecycle](https://github.com/JimmyAlter/ad-lifecycle) | PowerShell module for AD joiner / mover / leaver operations, `-WhatIf` on every write, Pester-tested | PowerShell · Pester |
 | [AssetDesk](https://github.com/JimmyAlter/AssetDesk) | IT service desk and asset inventory with server-enforced roles and a ticket lifecycle · [live demo](https://assetdesk-demo.vercel.app) | React · Vite · Node/Express · SQLite |
 | [CommerceSuite](https://github.com/JimmyAlter/CommerceSuite) | Procurement storefront: server-side totals and stock, order state machine, role-gated admin · [live demo](https://commercesuite-demo.vercel.app) | React · Vite · Node/Express · SQLite |
-| [Portfolio](https://github.com/JimmyAlter/thiagolangone) | Personal site · [live](https://thiagolangone.vercel.app) | React · Vite · TailwindCSS |
+| Portfolio (private repo) | Personal site · [live](https://thiagolangone.vercel.app) | React · Vite · TailwindCSS |
 
 ---
 
@@ -59,4 +61,6 @@ Read-only by default. Explicit confirmation before anything destructive. Access 
 
 Remote roles in IT automation and infrastructure engineering, applied AI / agent engineering, or platform and internal-tooling work. Based in UTC−3, overlapping a full working day with US Eastern and Central hours.
 
-📫 [thiagoivan029@gmail.com](mailto:thiagoivan029@gmail.com) · [Portfolio](https://thiagolangone.vercel.app) · [LinkedIn](https://www.linkedin.com/in/thiago-langone-365825229/)
+**Best way to reach me:** email, [thiagoivan029@gmail.com](mailto:thiagoivan029@gmail.com).
+
+[Portfolio](https://thiagolangone.vercel.app) · [LinkedIn](https://www.linkedin.com/in/thiago-langone-365825229/)
